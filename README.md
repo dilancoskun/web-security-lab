@@ -55,6 +55,9 @@ GET requests retrieve information, while POST requests submit data for server-si
 
 The backend processes requests and returns JSON responses with appropriate HTTP status codes.
 
+The simulated login interface demonstrates client-side validation only. Backend authentication is tested
+separately using Postman and fictional credentials.
+
 ## API Endpoints
 
 | Method | Endpoint | Description |
@@ -132,6 +135,8 @@ API endpoints were manually tested using Postman.
 | Profile after login | 200 | 200 | PASS |
 | Profile after logout | 401 | 401 | PASS |
 | Old session after server restart | 401 | 401 | PASS |
+| Login with invalid password | 401 | 401 | PASS |
+| Profile after failed login | 401 | 401 | PASS |
 
 Security headers and session cookie attributes were also manually inspected.
 
@@ -165,6 +170,3 @@ python -m venv .venv
 ## Disclaimer
 
 This project is intended for local educational purposes only. It uses fictional test credentials and is not designed for production deployment.
-
-| Login with invalid password | 401 | 401 | PASS |
-| Profile after failed login | 401 | 401 | PASS |

@@ -50,6 +50,7 @@ const buttonNo = document.getElementById("answerNo");
 const result = document.getElementById("quizResult");
 const scoreDisplay = document.getElementById("quizScore");
 const nextButton = document.getElementById("nextQuestion");
+nextButton.disabled = true;
 buttonYes.addEventListener("click", function() {
     checkAnswer(true);
 });

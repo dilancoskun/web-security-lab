@@ -68,10 +68,6 @@ a {
     transition: color 0.3s ease;
 }
 
-a:hover {
-    color: rgb(56, 129, 232);
-}
-
 button:disabled {
     background-color: rgb(140, 177, 229);
     opacity: 0.4;
