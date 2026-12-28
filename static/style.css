@@ -1,0 +1,83 @@
+body{
+    background-color: #0f172a;
+    color: white;
+    font-family: arial, sans-serif;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #1e293b;
+    padding: 32px;
+    width: 320px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.742);
+    border-radius: 16px;
+}
+
+input{
+    background-color: #0f172a;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 14px;
+}
+
+input:focus{
+    outline: 2px solid rgb(140, 177, 229);
+    outline-offset: 2px;
+}
+
+button{
+    background-color: rgb(140, 177, 229);
+    color: rgba(0, 0, 0, 0.819);
+    border: none;
+    border-radius: 16px;
+    padding: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+button:hover{
+    background-color: rgb(56, 129, 232);
+}
+
+.awareness-card{
+    background-color:  #1e293b;
+    max-width: 600px;
+    padding: 32px;
+    border-radius: 16px;
+    line-height: 1.6;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.742);
+}
+
+.awareness-card a:hover{
+    color:  rgb(56, 129, 232);
+}
+
+a {
+    color: rgb(140, 177, 229);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: rgb(56, 129, 232);
+}
+
+button:disabled {
+    background-color: rgb(140, 177, 229);
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+button:not(:disabled):hover {
+    background-color: rgb(56, 129, 232);
+}

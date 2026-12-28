@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="awareness-card">
+    <h2>Vertrauen ist keine Sicherheitsprüfung</h2>
+    <p>
+        Eine professionell gestaltete Loginseite ist kein Beweis
+        für ihre Echtheit oder Sicherheit. Angreifer können das
+        Design vertrauenswürdiger Websites nachahmen, um Benutzer
+        zur Eingabe sensibler Daten zu verleiten. Überprüfe deshalb
+        immer die URL, die Herkunft des Links und die Plausibilität
+        der Anmeldeaufforderung, bevor du persönliche Daten eingibst.
+        Auch eine HTTPS-Verbindung allein garantiert nicht,
+        dass eine Website vertrauenswürdig ist.
+    </p>
+
+    <h3>Teste dein Wissen</h3>
+
+<p id="quizProgress"></p>
+<progress id="progressBar" value="0" max="100"></progress>
+<p id="quizQuestion"></p>
+
+<button type="button" id="answerYes">Ja</button>
+<button type="button" id="answerNo">Nein</button>
+
+<p id="quizResult"></p>
+<p id="quizScore"></p>
+
+<button type="button" id="nextQuestion">Weiter</button>
+<p></p>
+<a href="/">Zurück zur Startseite</a>
+</div>
+<script src="/static/awareness.js"></script>
+</body>
+</html>
