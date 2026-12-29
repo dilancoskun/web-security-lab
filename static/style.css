@@ -46,10 +46,6 @@ button{
     transition: background-color 0.2s ease;
 }
 
-button:hover{
-    background-color: rgb(56, 129, 232);
-}
-
 .awareness-card{
     background-color:  #1e293b;
     max-width: 600px;
@@ -66,6 +62,10 @@ button:hover{
 a {
     color: rgb(140, 177, 229);
     transition: color 0.3s ease;
+}
+
+a:hover {
+    color: rgb(56, 129, 232);
 }
 
 button:disabled {
